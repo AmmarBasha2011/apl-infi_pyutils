@@ -1,20 +1,20 @@
 {
-  "name": "infi_pyutils",
-  "package": "infi.pyutils",
-  "version": "1.0.0",
-  "title": "مكتبة infi_pyutils — مكتبة infi للغة APL للغة APL",
-  "description": "مكتبة infi للغة APL. كلمات عربية للغة APL تلف حزمة infi.",
-  "entry": "infi_pyutils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "infi.pyutils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "infi_pyutils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-infi_pyutils"
+ "name": "infi_pyutils",
+ "package": "infi.pyutils",
+ "version": "1.0.0",
+ "title": "مكتبة infi_pyutils للغة APL",
+ "description": "مكتبة infi للغة APL. كلمات عربية للغة APL تلف حزمة infi.",
+ "entry": "infi_pyutils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "infi.pyutils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "infi_pyutils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-infi_pyutils"
 }
